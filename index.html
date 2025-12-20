@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>电话标记查询</title>
+</head>
+<body>
+  <h2>电话标记查询</h2>
+  <input id="phone" placeholder="请输入手机号">
+  <button onclick="search()">查询</button>
+  <p id="result"></p >
+
+  <script>
+    function search() {
+      const phone = document.getElementById('phone').value;
+      if (!phone) {
+        document.getElementById('result').innerText = '请输入号码';
+        return;
+      }
+      document.getElementById('result').innerText =
+        '正在查询：' + phone + '（示例页面）';
+    }
+  </script>
+</body>
+</html>
